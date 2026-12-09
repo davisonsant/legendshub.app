@@ -7,6 +7,7 @@
   <p align="center">
     <strong>O LegendsHub é um jogo de gerenciamento de eSports profundamente inspirado em simuladores clássicos como Football Manager, Brasfoot e Elifoot, mas totalmente focado no universo competitivo e dinâmico de League of Legends.</strong>
   </p>
+
 ![GamingHub Home Page](./docs/screenshot.png)
 
 ![GamingHub Home Page](./docs/screenshot1.png)
