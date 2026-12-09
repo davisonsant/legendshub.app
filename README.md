@@ -44,7 +44,7 @@
 
 </div>
 
-# 🎮 features GamingHub
+# 🎮 features LegendsHub
 
 [![React](https://img.shields.io/badge/React-19-blue.svg)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-6-purple.svg)](https://vite.dev/)
@@ -197,12 +197,12 @@ Formato de Finais Regionais e Playoffs
 A fase final das ligas adota o sistema de Dupla Eliminação (Upper e Lower Bracket) em séries de MD3 ou MD5. Uma chave visual interativa exibe os resultados dos rivais em tempo real na tela principal. 
 BSI (Braslol Season Invitational) — O Torneio Internacional
 Os campeões e melhores qualificados de cada split regional carimbam o passaporte para o torneio mundial unificado. O torneio é dividido em abas limpas: 
-[Estrutura do BSI] 
+[Estrutura do MSI] 
     ├── Aba 1: Participantes (Seeds das regiões: KR, CN, EU, US, VN, BR) [cite: 1326, 1327, 1341]
     ├── Aba 2: Play-In (Fase de pontos em MD3 com 4 times; Top 2 avançam) [cite: 1325, 1331, 1332, 1334]
     ├── Aba 3: Fase Principal (Round-Robin em MD1 com 8 times; 7 rodadas simultâneas; Top 6 avançam) [cite: 1327, 1336, 1337, 1338, 1340]
-    ├── Aba 4: Playoffs do BSI (Chave de dupla eliminação em séries MD5 até a Grande Final) [cite: 1327, 1343, 1344]
-    └── Aba 5: Campeão do BSI (Exibe o logo do vencedor, prêmio em dinheiro e estatísticas) [cite: 1327, 1348]
+    ├── Aba 4: Playoffs do MSI (Chave de dupla eliminação em séries MD5 até a Grande Final) [cite: 1327, 1343, 1344]
+    └── Aba 5: Campeão do MSI (Exibe o logo do vencedor, prêmio em dinheiro e estatísticas) [cite: 1327, 1348]
 Nota de Conforto: Há um botão chamado Pular para o Campeão para simular as partidas internacionais instantaneamente caso o jogador queira avançar rápido. 
 Renovação de Contratos e Envelhecimento
 Ao clicar em Fechar BSI e Iniciar Novo Split, a temporada avança: 
