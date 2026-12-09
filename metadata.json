@@ -1,0 +1,8 @@
+{
+  "name": "GamingHub",
+  "description": "Um sofisticado gerenciador de biblioteca de jogos pessoal para acompanhar sua coleção, jogos pendentes e progresso com uma interface moderna e elegante.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
